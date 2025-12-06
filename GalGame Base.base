@@ -1,0 +1,10 @@
+filters:
+  and:
+    - up.containsAny(link("GalGame"))
+views:
+  - type: cards
+    name: Cards
+    sort:
+      - property: file.ctime
+        direction: DESC
+    image: note.cover
